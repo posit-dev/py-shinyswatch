@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -73,14 +73,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-79894a54635ca942e150e4a63ef7f28c.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dde02ce4c633e0f27ec1a8395675d2d0.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-adfebb950e0cab7f55364b8846490bc8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-45101899893d3ae1f93186bdbda61e85.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -112,19 +113,18 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">shinyswatch</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -158,6 +158,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
             <div class="quarto-navbar-tools">
     <a href="https://github.com/posit-dev/py-shinyswatch" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-github"></i></a>
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -167,7 +168,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
@@ -177,62 +178,70 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>All notable changes to <code>shinyswatch</code> will be documented in this file.</p>
 <p>The format is based on <a href="https://keepachangelog.com/en/1.0.0/">Keep a Changelog</a>, and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semantic Versioning</a>.</p>
 <section id="section" class="level2">
-<h2 class="anchored" data-anchor-id="section">[0.14.0] - 2026-10-29</h2>
+<h2 class="anchored" data-anchor-id="section">[0.15.0] - 2026-12-11</h2>
+<ul>
+<li><p>Update pre-built shinyswatch themes for use with Shiny v1.10.0. This picks up the card rule that keeps <code>ui.modal_show()</code> dialogs above a full-screen <code>ui.card()</code>, and the offcanvas closing styles, neither of which were present in the themes pre-built against Shiny v1.9.0. (#63)</p></li>
+<li><p>shinyswatch now requires Shiny v1.10.0 or later. (#63)</p></li>
+<li><p>Python 3.10 is no longer supported, and Python 3.15 now is: shinyswatch requires Python 3.11 or later. (#63)</p></li>
+</ul>
+</section>
+<section id="section-1" class="level2">
+<h2 class="anchored" data-anchor-id="section-1">[0.14.0] - 2026-10-29</h2>
 <ul>
 <li><p>Update pre-built shinyswatch themes for use with Shiny v1.9.0. This picks up the new <code>--bslib-toolbar-font-size</code> CSS variable for toolbars and the page-level sidebar layout fixes for <code>page_sidebar()</code> and <code>page_navbar()</code>, neither of which were present in the themes pre-built against Shiny v1.8.0. (#62)</p></li>
 <li><p>shinyswatch now requires Shiny v1.9.0 or later. (#62)</p></li>
 </ul>
 </section>
-<section id="section-1" class="level2">
-<h2 class="anchored" data-anchor-id="section-1">[0.13.1] - 2026-09-12</h2>
+<section id="section-2" class="level2">
+<h2 class="anchored" data-anchor-id="section-2">[0.13.1] - 2026-09-12</h2>
 <ul>
 <li>The theme API reference examples now use <code>ui.output_code()</code> / <code>@render.code</code> instead of <code>ui.output_text_verbatim()</code>, which Shiny v1.8.0 deprecates. Copying an example into an app no longer raises a <code>ShinyDeprecationWarning</code>, and the example keeps its monospaced output box. (#60)</li>
 </ul>
 </section>
-<section id="section-2" class="level2">
-<h2 class="anchored" data-anchor-id="section-2">[0.13.0] - 2026-09-12</h2>
+<section id="section-3" class="level2">
+<h2 class="anchored" data-anchor-id="section-3">[0.13.0] - 2026-09-12</h2>
 <ul>
 <li><p>Update pre-built shinyswatch themes for use with Shiny v1.8.0. This picks up the popover/tooltip rule that keeps a dynamically-rendered output from collapsing to zero width, which was not present in the themes pre-built against Shiny v1.7.0. (#59)</p></li>
 <li><p>shinyswatch now requires Shiny v1.8.0 or later. (#59)</p></li>
 </ul>
 </section>
-<section id="section-3" class="level2">
-<h2 class="anchored" data-anchor-id="section-3">[0.12.0] - 2026-07-29</h2>
+<section id="section-4" class="level2">
+<h2 class="anchored" data-anchor-id="section-4">[0.12.0] - 2026-07-29</h2>
 <ul>
 <li><p>Update pre-built shinyswatch themes for use with Shiny v1.7.0. This picks up the new Bootstrap Offcanvas styles behind <code>shiny.ui.offcanvas()</code> and the sidebar resize handle fixes, neither of which were present in the themes pre-built against Shiny v1.6.3. (#57)</p></li>
 <li><p>shinyswatch now requires Shiny v1.7.0 or later. (#57)</p></li>
 </ul>
 </section>
-<section id="section-4" class="level2">
-<h2 class="anchored" data-anchor-id="section-4">[0.11.0] - 2026-06-01</h2>
+<section id="section-5" class="level2">
+<h2 class="anchored" data-anchor-id="section-5">[0.11.0] - 2026-06-01</h2>
 <ul>
 <li><p>Added the <code>brite</code> theme. (#56)</p></li>
 <li><p>Update pre-built shinyswatch themes for use with Shiny v1.6.3. (#56)</p></li>
 <li><p>shinyswatch now requires Shiny v1.6.3 or later and Python 3.10 or later. Python 3.9 is no longer supported. (#56)</p></li>
 </ul>
 </section>
-<section id="section-5" class="level2">
-<h2 class="anchored" data-anchor-id="section-5">[0.10.0] - 2026-03-20</h2>
+<section id="section-6" class="level2">
+<h2 class="anchored" data-anchor-id="section-6">[0.10.0] - 2026-03-20</h2>
 <ul>
 <li>Update pre-built shinyswatch themes for use with Shiny v1.6.0. (#54)</li>
 </ul>
 </section>
-<section id="section-6" class="level2">
-<h2 class="anchored" data-anchor-id="section-6">[0.9.0] - 2025-03-03</h2>
+<section id="section-7" class="level2">
+<h2 class="anchored" data-anchor-id="section-7">[0.9.0] - 2025-03-03</h2>
 <ul>
 <li><p>The theme picker can now be used with dynamic UI, e.g.&nbsp;<code>shiny.ui.output_ui()</code> and <code>shiny.render.ui()</code>. Be careful when using the theme picker in this way: only one theme picker is allowed in the app at a time. (#51)</p></li>
 <li><p>Update pre-built shinyswatch themes for use with Shiny v1.3.0. In this release, the navbar colors of Bootswatch themes are less opinionated by default and are designed to work well in light and dark modes. To set navbar colors with Shiny v1.3.0, use <code>shiny.ui.navbar_options()</code>. <a href="https://shiny.posit.co/py/api/core/ui.navbar_options.html#shiny.ui.navbar_options">The documentation for <code>ui.navbar_options()</code></a> includes instructions for setting navbar colors from Bootswatch examples. (#52)</p></li>
 </ul>
 </section>
-<section id="section-7" class="level2">
-<h2 class="anchored" data-anchor-id="section-7">[0.8.0] - 2024-11-07</h2>
+<section id="section-8" class="level2">
+<h2 class="anchored" data-anchor-id="section-8">[0.8.0] - 2024-11-07</h2>
 <ul>
 <li><p>The theme picker’s message warning users to include <code>shinyswatch.theme_picker_server()</code> is now correctly hidden if the app takes longer than expected to start up. (#47)</p></li>
 <li><p>shinyswatch now requires <a href="https://shiny.posit.co/blog/posts/shiny-python-1.2/">Shiny v1.2.0</a>. (#48)</p></li>
 </ul>
 </section>
-<section id="section-8" class="level2">
-<h2 class="anchored" data-anchor-id="section-8">[0.7.0] - 2024-07-18</h2>
+<section id="section-9" class="level2">
+<h2 class="anchored" data-anchor-id="section-9">[0.7.0] - 2024-07-18</h2>
 <section id="breaking-changes" class="level3">
 <h3 class="anchored" data-anchor-id="breaking-changes">Breaking changes</h3>
 <ul>
@@ -250,14 +259,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </ul>
 </section>
 </section>
-<section id="section-9" class="level2">
-<h2 class="anchored" data-anchor-id="section-9">[0.6.1] - 2024-04-23</h2>
+<section id="section-10" class="level2">
+<h2 class="anchored" data-anchor-id="section-10">[0.6.1] - 2024-04-23</h2>
 <ul>
 <li>Include missing theme picker assets in the package. (#36)</li>
 </ul>
 </section>
-<section id="section-10" class="level2">
-<h2 class="anchored" data-anchor-id="section-10">[0.6.0] - 2024-04-16</h2>
+<section id="section-11" class="level2">
+<h2 class="anchored" data-anchor-id="section-11">[0.6.0] - 2024-04-16</h2>
 <section id="new-features-1" class="level3">
 <h3 class="anchored" data-anchor-id="new-features-1">New features</h3>
 <ul>
@@ -272,14 +281,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </ul>
 </section>
 </section>
-<section id="section-11" class="level2">
-<h2 class="anchored" data-anchor-id="section-11">[0.5.1] - 2024-03-07</h2>
+<section id="section-12" class="level2">
+<h2 class="anchored" data-anchor-id="section-12">[0.5.1] - 2024-03-07</h2>
 <ul>
 <li>Add typed attributes in the theme’s color class for stronger type checking.</li>
 </ul>
 </section>
-<section id="section-12" class="level2">
-<h2 class="anchored" data-anchor-id="section-12">[0.5.0] - 2024-03-07</h2>
+<section id="section-13" class="level2">
+<h2 class="anchored" data-anchor-id="section-13">[0.5.0] - 2024-03-07</h2>
 <section id="breaking-changes-1" class="level3">
 <h3 class="anchored" data-anchor-id="breaking-changes-1">Breaking changes</h3>
 <ul>
@@ -309,14 +318,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </ul>
 </section>
 </section>
-<section id="section-13" class="level2">
-<h2 class="anchored" data-anchor-id="section-13">[0.4.2] - 2023-12-22</h2>
+<section id="section-14" class="level2">
+<h2 class="anchored" data-anchor-id="section-14">[0.4.2] - 2023-12-22</h2>
 <ul>
 <li>Update bootswatch themes. (#24)</li>
 </ul>
 </section>
-<section id="section-14" class="level2">
-<h2 class="anchored" data-anchor-id="section-14">[0.4.1] - 2023-10-31</h2>
+<section id="section-15" class="level2">
+<h2 class="anchored" data-anchor-id="section-15">[0.4.1] - 2023-10-31</h2>
 <section id="new-features-3" class="level3">
 <h3 class="anchored" data-anchor-id="new-features-3">New features</h3>
 <ul>
@@ -324,8 +333,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </ul>
 </section>
 </section>
-<section id="section-15" class="level2">
-<h2 class="anchored" data-anchor-id="section-15">[0.4.0] - 2023-10-31</h2>
+<section id="section-16" class="level2">
+<h2 class="anchored" data-anchor-id="section-16">[0.4.0] - 2023-10-31</h2>
 <section id="new-features-4" class="level3">
 <h3 class="anchored" data-anchor-id="new-features-4">New features</h3>
 <ul>
@@ -333,8 +342,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </ul>
 </section>
 </section>
-<section id="section-16" class="level2">
-<h2 class="anchored" data-anchor-id="section-16">[0.3.1] - 2023-08-20</h2>
+<section id="section-17" class="level2">
+<h2 class="anchored" data-anchor-id="section-17">[0.3.1] - 2023-08-20</h2>
 <section id="bug-fixes" class="level3">
 <h3 class="anchored" data-anchor-id="bug-fixes">Bug fixes</h3>
 <ul>
@@ -342,8 +351,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </ul>
 </section>
 </section>
-<section id="section-17" class="level2">
-<h2 class="anchored" data-anchor-id="section-17">[0.3.0] - 2023-08-20</h2>
+<section id="section-18" class="level2">
+<h2 class="anchored" data-anchor-id="section-18">[0.3.0] - 2023-08-20</h2>
 <section id="new-features-5" class="level3">
 <h3 class="anchored" data-anchor-id="new-features-5">New features</h3>
 <ul>
@@ -358,8 +367,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </ul>
 </section>
 </section>
-<section id="section-18" class="level2">
-<h2 class="anchored" data-anchor-id="section-18">[0.2.4] - 2023-04-18</h2>
+<section id="section-19" class="level2">
+<h2 class="anchored" data-anchor-id="section-19">[0.2.4] - 2023-04-18</h2>
 <section id="bug-fixes-2" class="level3">
 <h3 class="anchored" data-anchor-id="bug-fixes-2">Bug fixes</h3>
 <ul>
@@ -368,8 +377,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </ul>
 </section>
 </section>
-<section id="section-19" class="level2">
-<h2 class="anchored" data-anchor-id="section-19">[0.2.2] - 2023-04-18</h2>
+<section id="section-20" class="level2">
+<h2 class="anchored" data-anchor-id="section-20">[0.2.2] - 2023-04-18</h2>
 <section id="other-changes" class="level3">
 <h3 class="anchored" data-anchor-id="other-changes">Other changes</h3>
 <ul>
@@ -377,8 +386,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </ul>
 </section>
 </section>
-<section id="section-20" class="level2">
-<h2 class="anchored" data-anchor-id="section-20">[0.2.1] - 2023-04-18</h2>
+<section id="section-21" class="level2">
+<h2 class="anchored" data-anchor-id="section-21">[0.2.1] - 2023-04-18</h2>
 <section id="other-changes-1" class="level3">
 <h3 class="anchored" data-anchor-id="other-changes-1">Other changes</h3>
 <ul>
@@ -386,8 +395,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </ul>
 </section>
 </section>
-<section id="section-21" class="level2">
-<h2 class="anchored" data-anchor-id="section-21">[0.2.0] - 2023-04-14</h2>
+<section id="section-22" class="level2">
+<h2 class="anchored" data-anchor-id="section-22">[0.2.0] - 2023-04-14</h2>
 <section id="new-features-6" class="level3">
 <h3 class="anchored" data-anchor-id="new-features-6">New features</h3>
 <ul>
@@ -479,7 +488,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -488,8 +498,69 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -503,6 +574,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -665,44 +737,54 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -801,6 +883,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     }
   });
   </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
@@ -808,7 +893,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p>shinyswatch v0.14.0</p>
+<p>shinyswatch v0.15.0</p>
 </div>
     <div class="nav-footer-right">
       &nbsp;
