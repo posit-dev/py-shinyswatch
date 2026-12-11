@@ -7,11 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.15.0] - 2026-12-11
 
-* Update pre-built shinyswatch themes for use with Shiny v1.10.0. This picks up the card rule that keeps `ui.modal_show()` dialogs above a full-screen `ui.card()`, and the offcanvas closing styles, neither of which were present in the themes pre-built against Shiny v1.9.0. (#PR)
+* Update pre-built shinyswatch themes for use with Shiny v1.10.0. This picks up the card rule that keeps `ui.modal_show()` dialogs above a full-screen `ui.card()`, and the offcanvas closing styles, neither of which were present in the themes pre-built against Shiny v1.9.0. (#63)
 
-* shinyswatch now requires Shiny v1.10.0 or later. (#PR)
+* shinyswatch now requires Shiny v1.10.0 or later. (#63)
 
-* Python 3.10 is no longer supported, and Python 3.15 now is: shinyswatch requires Python 3.11 or later. (#PR)
+* Python 3.10 is no longer supported, and Python 3.15 now is: shinyswatch requires Python 3.11 or later. (#63)
 
 ## [0.14.0] - 2026-10-29
 
