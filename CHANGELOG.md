@@ -5,6 +5,14 @@ All notable changes to `shinyswatch` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.15.0] - 2026-12-11
+
+* Update pre-built shinyswatch themes for use with Shiny v1.10.0. This picks up the card rule that keeps `ui.modal_show()` dialogs above a full-screen `ui.card()`, and the offcanvas closing styles, neither of which were present in the themes pre-built against Shiny v1.9.0. (#PR)
+
+* shinyswatch now requires Shiny v1.10.0 or later. (#PR)
+
+* Python 3.10 is no longer supported, and Python 3.15 now is: shinyswatch requires Python 3.11 or later. (#PR)
+
 ## [0.14.0] - 2026-10-29
 
 * Update pre-built shinyswatch themes for use with Shiny v1.9.0. This picks up the new `--bslib-toolbar-font-size` CSS variable for toolbars and the page-level sidebar layout fixes for `page_sidebar()` and `page_navbar()`, neither of which were present in the themes pre-built against Shiny v1.8.0. (#62)
